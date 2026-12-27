@@ -12,6 +12,17 @@ This app is not a backup camera. It shares one camera with the head unit's own b
 version 1.0 froze that view. Close Hitch View before backing up, check that the picture is moving,
 and use your mirrors. It has been tested on one head unit only. Use at your own risk.
 
+## Install
+
+1. Download the APK from the [latest release](https://github.com/rimpin/hitchview/releases/latest).
+2. Copy it to the head unit (USB drive or browser download), tap it and allow the install.
+3. Open Hitch View and allow camera access.
+4. While parked, with your foot on the brake, open Hitch View and shift into reverse. Check that the
+   normal backup view comes up **and that the picture is moving**. If it is frozen, uninstall the app.
+
+Only for ATOTO S8 units like the one above. It relies on that firmware's reverse signal and camera
+number.
+
 ## How it shares the camera
 
 When reverse is selected, the head unit's `camerad` service tries to open the camera. That first try
